@@ -88,6 +88,9 @@ Docker部署版本:https://hub.docker.com/r/arvon2014/webstack-laravel
 #### 方法11. VUE版本
 开源地址: https://github.com/Anjaxs/WebStack-vue/tree/master
 
+#### 方法11.1 Vue3 版本 TideStack
+开源地址: https://github.com/mastwet/TideStack
+
 #### 方法12. flask-blog-platform
 开源地址: https://github.com/shitianfang/flask-blog-platform/tree/master
 
@@ -189,5 +192,4 @@ Screenshot 📷
 ![](http://7xnb6x.com1.z0.glb.clouddn.com/webstack-04-infomation.png)
 ![](http://7xnb6x.com1.z0.glb.clouddn.com/webstack-05-production.png)
 ![](http://7xnb6x.com1.z0.glb.clouddn.com/webstack-06-production2.png)
-
 
