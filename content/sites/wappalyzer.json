@@ -1,0 +1,8 @@
+{
+  "name": "wappalyzer",
+  "url": "https://www.wappalyzer.com/",
+  "description": "Identify technology on websites",
+  "logo": "wappalyzer.png",
+  "category": "Chrome插件",
+  "order": 199
+}

@@ -1,0 +1,8 @@
+{
+  "name": "svgomg",
+  "url": "https://jakearchibald.github.io/svgomg/",
+  "description": "SVG在线压缩平台",
+  "logo": "svgomg.png",
+  "category": "在线工具",
+  "order": 197
+}

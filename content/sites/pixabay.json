@@ -1,0 +1,8 @@
+{
+  "name": "pixabay",
+  "url": "https://pixabay.com/",
+  "description": "可在任何地方使用的免费图片和视频",
+  "logo": "pixabay.png",
+  "category": "摄影图库",
+  "order": 131
+}

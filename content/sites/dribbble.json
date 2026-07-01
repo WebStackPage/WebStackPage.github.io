@@ -1,0 +1,8 @@
+{
+  "name": "Dribbble",
+  "url": "https://dribbble.com/",
+  "description": "全球UI设计师作品分享平台。",
+  "logo": "dribbble.png",
+  "category": "常用推荐",
+  "order": 1
+}

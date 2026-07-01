@@ -1,0 +1,52 @@
+name: Build Navigation Data
+
+on:
+  push:
+    branches:
+      - master
+      - main
+    paths:
+      - 'content/sites/**'
+      - 'content/categories.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Build navigation data
+        run: node scripts/build-data.js
+
+      - name: Check for changes
+        id: changes
+        run: |
+          git add data/sites.json
+          if git diff --cached --quiet; then
+            echo "changed=false" >> $GITHUB_OUTPUT
+            echo "No changes to data/sites.json"
+          else
+            echo "changed=true" >> $GITHUB_OUTPUT
+            echo "Changes detected in data/sites.json"
+          fi
+
+      - name: Commit changes
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: auto-rebuild data/sites.json [skip ci]"
+          git push

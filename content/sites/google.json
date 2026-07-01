@@ -1,0 +1,8 @@
+{
+  "name": "Google",
+  "url": "https://www.google.com/",
+  "description": "全球最大的UI学习分享平台",
+  "logo": "google.png",
+  "category": "常用推荐",
+  "order": 11
+}

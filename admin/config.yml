@@ -1,0 +1,127 @@
+# Decap CMS Configuration
+# 文档: https://decapcms.org/docs/configuration/
+
+# 本地开发模式 (运行 npx decap-server 后可在 localhost 访问 /admin/)
+local_backend: true
+
+# ─── 后端配置 ───
+# 方式一: GitHub OAuth (适用于 GitHub Pages 部署)
+# 需要配置 OAuth Provider, 详见 README 说明
+backend:
+  name: github
+  repo: imhardcore/nav
+  branch: master
+  base_url: https://api.netlify.com
+  auth_endpoint: auth
+
+# 方式二: Git Gateway (适用于 Netlify 部署)
+# 取消下方注释并注释掉上方 backend 配置即可使用
+# backend:
+#   name: git-gateway
+#   branch: master
+
+# ─── 媒体配置 ───
+# 上传的 Logo 图片存储位置
+media_folder: "assets/images/logos"
+# 浏览器访问图片的 URL 前缀
+public_folder: "/assets/images/logos"
+
+# ─── 发布模式 (可选) ───
+# 取消下行注释可启用编辑工作流 (草稿 → 审核 → 发布)
+# publish_mode: editorial_workflow
+
+# ─── 站点配置 ───
+site_url: https://imhardcore.github.io/nav
+
+# ─── 内容集合 ───
+collections:
+  # ===== 网址导航条目 =====
+  - name: "sites"
+    label: "🌐 网址导航"
+    label_singular: "网址"
+    description: "管理导航网站中的所有网址条目"
+    folder: "content/sites"
+    create: true
+    delete: true
+    format: "json"
+    extension: "json"
+    slug: "{{slug}}"
+    summary: "{{name}} — {{category}}"
+    sortable_fields: ['name', 'category', 'order']
+    view_filters:
+      - label: "常用推荐"
+        field: category
+        pattern: "常用推荐"
+      - label: "社区资讯"
+        field: category
+        pattern: "社区资讯"
+      - label: "灵感采集"
+        field: category
+        pattern: "发现产品"
+      - label: "素材资源"
+        field: category
+        pattern: "图标素材"
+    fields:
+      - { label: "名称", name: "name", widget: "string", hint: "网站名称，如 Dribbble" }
+      - { label: "网址", name: "url", widget: "string", hint: "完整 URL，如 https://dribbble.com/" }
+      - { label: "描述", name: "description", widget: "text", hint: "网站简介" }
+      - { label: "Logo", name: "logo", widget: "image", required: false, hint: "上传或选择网站 Logo 图片" }
+      - label: "分类"
+        name: "category"
+        widget: "select"
+        hint: "选择该网址所属分类"
+        options:
+          - { label: "常用推荐", value: "常用推荐" }
+          - { label: "社区资讯", value: "社区资讯" }
+          - { label: "灵感采集 → 发现产品", value: "发现产品" }
+          - { label: "灵感采集 → 界面灵感", value: "界面灵感" }
+          - { label: "灵感采集 → 网页灵感", value: "网页灵感" }
+          - { label: "素材资源 → 图标素材", value: "图标素材" }
+          - { label: "素材资源 → LOGO设计", value: "LOGO设计" }
+          - { label: "素材资源 → 平面素材", value: "平面素材" }
+          - { label: "素材资源 → UI资源", value: "UI资源" }
+          - { label: "素材资源 → Sketch资源", value: "Sketch资源" }
+          - { label: "素材资源 → 字体资源", value: "字体资源" }
+          - { label: "素材资源 → Mockup", value: "Mockup" }
+          - { label: "素材资源 → 摄影图库", value: "摄影图库" }
+          - { label: "素材资源 → PPT资源", value: "PPT资源" }
+          - { label: "常用工具 → 图形创意", value: "图形创意" }
+          - { label: "常用工具 → 界面设计", value: "界面设计" }
+          - { label: "常用工具 → 交互动效", value: "交互动效" }
+          - { label: "常用工具 → 在线配色", value: "在线配色" }
+          - { label: "常用工具 → 在线工具", value: "在线工具" }
+          - { label: "常用工具 → Chrome插件", value: "Chrome插件" }
+          - { label: "学习教程 → 设计规范", value: "设计规范" }
+          - { label: "学习教程 → 视频教程", value: "视频教程" }
+          - { label: "学习教程 → 设计文章", value: "设计文章" }
+          - { label: "学习教程 → 设计电台", value: "设计电台" }
+          - { label: "学习教程 → 交互设计", value: "交互设计" }
+          - { label: "UED团队", value: "UED团队" }
+      - { label: "排序", name: "order", widget: "number", default: 100, hint: "数字越小越靠前", value_type: "int" }
+
+  # ===== 分类管理 =====
+  - name: "categories"
+    label: "📁 分类管理"
+    description: "管理导航网站的分类结构"
+    files:
+      - file: "content/categories.json"
+        label: "分类配置"
+        name: "categories"
+        format: "json"
+        fields:
+          - label: "分类列表"
+            name: "categories"
+            widget: "list"
+            hint: "所有分类及其层级关系"
+            fields:
+              - { label: "分类名称", name: "name", widget: "string" }
+              - { label: "父级分组", name: "parent", widget: "string", required: false, hint: "如属于某个父级分组则填写，如 灵感采集、素材资源等" }
+              - { label: "图标", name: "icon", widget: "string", required: false, hint: "Linecons 图标类名，如 linecons-star" }
+              - { label: "排序", name: "order", widget: "number", value_type: "int" }
+          - label: "父级分组"
+            name: "parent_groups"
+            widget: "list"
+            hint: "包含子分类的父级分组"
+            fields:
+              - { label: "分组名称", name: "name", widget: "string" }
+              - { label: "图标", name: "icon", widget: "string" }

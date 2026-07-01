@@ -1,0 +1,8 @@
+{
+  "name": "Unsplash",
+  "url": "https://unsplash.com/",
+  "description": "Beautiful, free photos.",
+  "logo": "unsplash.png",
+  "category": "摄影图库",
+  "order": 128
+}

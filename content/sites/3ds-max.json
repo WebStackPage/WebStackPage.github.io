@@ -1,0 +1,8 @@
+{
+  "name": "3ds-max",
+  "url": "https://www.autodesk.com/products/3ds-max/overview",
+  "description": "3D modeling, animation, and rendering software",
+  "logo": "3dsmax.png",
+  "category": "图形创意",
+  "order": 164
+}

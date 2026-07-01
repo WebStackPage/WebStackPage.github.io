@@ -1,0 +1,8 @@
+{
+  "name": "Youtube",
+  "url": "https://www.youtube.com/",
+  "description": "全球最大的学习分享平台",
+  "logo": "youtube.png",
+  "category": "常用推荐",
+  "order": 10
+}

@@ -1,0 +1,8 @@
+{
+  "name": "慕课网",
+  "url": "https://www.imooc.com/",
+  "description": "程序员的梦工厂（有UI课程）",
+  "logo": "imooc.png",
+  "category": "视频教程",
+  "order": 213
+}

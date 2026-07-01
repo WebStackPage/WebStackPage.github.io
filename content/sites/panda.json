@@ -1,0 +1,8 @@
+{
+  "name": "Panda",
+  "url": "http://usepanda.com/",
+  "description": "A smart news reader built for productivity.",
+  "logo": "usepanda.png",
+  "category": "Chrome插件",
+  "order": 200
+}

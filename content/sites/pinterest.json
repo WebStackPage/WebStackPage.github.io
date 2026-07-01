@@ -1,0 +1,8 @@
+{
+  "name": "Pinterest",
+  "url": "https://www.pinterest.com/",
+  "description": "全球美图收藏采集站",
+  "logo": "pinterest.png",
+  "category": "常用推荐",
+  "order": 5
+}

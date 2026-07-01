@@ -1,0 +1,8 @@
+{
+  "name": "goqr",
+  "url": "http://goqr.me/",
+  "description": "create QR codes for free (Logo, T-Shirt, vCard, EPS)",
+  "logo": "goqr.png",
+  "category": "在线工具",
+  "order": 193
+}

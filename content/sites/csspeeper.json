@@ -1,0 +1,8 @@
+{
+  "name": "csspeeper",
+  "url": "https://csspeeper.com/",
+  "description": "Smart CSS viewer tailored for Designers.",
+  "logo": "csspeeper.png",
+  "category": "Chrome插件",
+  "order": 202
+}

@@ -1,0 +1,8 @@
+{
+  "name": "insight",
+  "url": "http://insight.io/",
+  "description": "IDE-like code search and navigation, on the cloud",
+  "logo": "insight.png",
+  "category": "Chrome插件",
+  "order": 203
+}

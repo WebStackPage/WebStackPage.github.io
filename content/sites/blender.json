@@ -1,0 +1,8 @@
+{
+  "name": "Blender",
+  "url": "https://www.blender.org/",
+  "description": "Blender is the free and open source 3D creation suite.",
+  "logo": "blender.png",
+  "category": "图形创意",
+  "order": 165
+}

@@ -1,0 +1,10 @@
+# WorkBuddy
+.workbuddy/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temp files
+*.tmp
+._*

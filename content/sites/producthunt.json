@@ -1,0 +1,8 @@
+{
+  "name": "Producthunt",
+  "url": "https://www.producthunt.com/",
+  "description": "发现新鲜有趣的产品",
+  "logo": "producthunt.png",
+  "category": "常用推荐",
+  "order": 9
+}

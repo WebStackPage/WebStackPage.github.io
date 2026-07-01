@@ -1,0 +1,8 @@
+{
+  "name": "Behance",
+  "url": "https://behance.net/",
+  "description": "Adobe旗下的设计师交流平台，来自世界各地的设计师在这里分享自己的作品。",
+  "logo": "behance.png",
+  "category": "常用推荐",
+  "order": 2
+}

@@ -1,0 +1,178 @@
+{
+  "categories": [
+    {
+      "name": "常用推荐",
+      "parent": null,
+      "icon": "linecons-star",
+      "order": 1
+    },
+    {
+      "name": "社区资讯",
+      "parent": null,
+      "icon": "linecons-doc",
+      "order": 2
+    },
+    {
+      "name": "发现产品",
+      "parent": "灵感采集",
+      "icon": null,
+      "order": 3
+    },
+    {
+      "name": "界面灵感",
+      "parent": "灵感采集",
+      "icon": null,
+      "order": 4
+    },
+    {
+      "name": "网页灵感",
+      "parent": "灵感采集",
+      "icon": null,
+      "order": 5
+    },
+    {
+      "name": "图标素材",
+      "parent": "素材资源",
+      "icon": null,
+      "order": 6
+    },
+    {
+      "name": "LOGO设计",
+      "parent": "素材资源",
+      "icon": null,
+      "order": 7
+    },
+    {
+      "name": "平面素材",
+      "parent": "素材资源",
+      "icon": null,
+      "order": 8
+    },
+    {
+      "name": "UI资源",
+      "parent": "素材资源",
+      "icon": null,
+      "order": 9
+    },
+    {
+      "name": "Sketch资源",
+      "parent": "素材资源",
+      "icon": null,
+      "order": 10
+    },
+    {
+      "name": "字体资源",
+      "parent": "素材资源",
+      "icon": null,
+      "order": 11
+    },
+    {
+      "name": "Mockup",
+      "parent": "素材资源",
+      "icon": null,
+      "order": 12
+    },
+    {
+      "name": "摄影图库",
+      "parent": "素材资源",
+      "icon": null,
+      "order": 13
+    },
+    {
+      "name": "PPT资源",
+      "parent": "素材资源",
+      "icon": null,
+      "order": 14
+    },
+    {
+      "name": "图形创意",
+      "parent": "常用工具",
+      "icon": null,
+      "order": 15
+    },
+    {
+      "name": "界面设计",
+      "parent": "常用工具",
+      "icon": null,
+      "order": 16
+    },
+    {
+      "name": "交互动效",
+      "parent": "常用工具",
+      "icon": null,
+      "order": 17
+    },
+    {
+      "name": "在线配色",
+      "parent": "常用工具",
+      "icon": null,
+      "order": 18
+    },
+    {
+      "name": "在线工具",
+      "parent": "常用工具",
+      "icon": null,
+      "order": 19
+    },
+    {
+      "name": "Chrome插件",
+      "parent": "常用工具",
+      "icon": null,
+      "order": 20
+    },
+    {
+      "name": "设计规范",
+      "parent": "学习教程",
+      "icon": null,
+      "order": 21
+    },
+    {
+      "name": "视频教程",
+      "parent": "学习教程",
+      "icon": null,
+      "order": 22
+    },
+    {
+      "name": "设计文章",
+      "parent": "学习教程",
+      "icon": null,
+      "order": 23
+    },
+    {
+      "name": "设计电台",
+      "parent": "学习教程",
+      "icon": null,
+      "order": 24
+    },
+    {
+      "name": "交互设计",
+      "parent": "学习教程",
+      "icon": null,
+      "order": 25
+    },
+    {
+      "name": "UED团队",
+      "parent": null,
+      "icon": "linecons-user",
+      "order": 26
+    }
+  ],
+  "parent_groups": [
+    {
+      "name": "灵感采集",
+      "icon": "linecons-lightbulb"
+    },
+    {
+      "name": "素材资源",
+      "icon": "linecons-thumbs-up"
+    },
+    {
+      "name": "常用工具",
+      "icon": "linecons-diamond"
+    },
+    {
+      "name": "学习教程",
+      "icon": "linecons-pencil"
+    }
+  ]
+}
